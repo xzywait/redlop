@@ -1,0 +1,23 @@
+# Env and secrets
+.env
+.env.*
+!.env.example
+
+# Foundry
+lib/
+out/
+cache/
+broadcast/
+
+# Node (if using npm for chainlink)
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
